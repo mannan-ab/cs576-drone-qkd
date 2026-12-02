@@ -1,0 +1,73 @@
+exp,config,policy,seed,size,topology,duration,load,hop_limit,drones,commands_pct,telemetry_pct,sensitive_pct,delivery_pct,refused_requests,mean_sensitive_hops,moves,flown_m,reposition_battery_pct,flagged_key_hops,detection_s,reroute_s,unprotected_hops_over_attacked_link,recovery_s,holds_above_90pct_s,hop_limit_drops,wall_s,sim_s_per_wall_s
+scaling,4 + priority scheduling,shortest,1,10,random:10:1,60,600.0,40,10,75.716,47.235,55.8,100.0,1322,2.3788,0,0.0,0.0,0,,,,,,0,1.76,34.09
+scaling,4 + priority scheduling,shortest,2,10,random:10:2,60,600.0,40,10,64.069,45.684,51.181,100.0,2638,2.5039,0,0.0,0.0,0,,,,,,0,1.933,31.04
+scaling,4 + priority scheduling,shortest,3,10,random:10:3,60,600.0,40,10,49.679,24.653,32.173,100.0,5359,3.253,0,0.0,0.0,0,,,,,,0,2.043,29.37
+scaling,4 + priority scheduling,shortest,4,10,random:10:4,60,600.0,40,10,39.306,13.24,21.098,100.0,7169,3.493,0,0.0,0.0,0,,,,,,0,2.429,24.7
+scaling,4 + priority scheduling,shortest,5,10,random:10:5,60,600.0,40,10,72.346,29.844,42.602,100.0,2532,3.1401,0,0.0,0.0,0,,,,,,0,1.934,31.02
+scaling,4 + priority scheduling,shortest,6,10,random:10:6,60,600.0,40,10,40.704,11.67,20.276,100.0,7688,3.877,0,0.0,0.0,0,,,,,,0,2.626,22.85
+scaling,4r random multipath + refresh + priority,random multipath,1,10,random:10:1,60,600.0,40,10,78.398,33.67,47.122,100.0,1176,2.3788,0,0.0,0.0,0,,,,,,0,2.145,27.97
+scaling,4r random multipath + refresh + priority,random multipath,2,10,random:10:2,60,600.0,40,10,64.42,35.431,44.098,100.0,1927,2.5039,0,0.0,0.0,0,,,,,,0,1.81,33.15
+scaling,4r random multipath + refresh + priority,random multipath,3,10,random:10:3,60,600.0,40,10,49.679,24.653,32.173,100.0,5372,3.253,0,0.0,0.0,0,,,,,,0,2.374,25.28
+scaling,4r random multipath + refresh + priority,random multipath,4,10,random:10:4,60,600.0,40,10,71.285,34.15,45.345,100.0,2844,3.493,0,0.0,0.0,0,,,,,,0,2.756,21.77
+scaling,4r random multipath + refresh + priority,random multipath,5,10,random:10:5,60,600.0,40,10,72.346,29.844,42.602,100.0,2532,3.1401,0,0.0,0.0,0,,,,,,0,2.569,23.36
+scaling,4r random multipath + refresh + priority,random multipath,6,10,random:10:6,60,600.0,40,10,40.704,11.67,20.276,100.0,7945,3.877,0,0.0,0.0,0,,,,,,0,3.292,18.23
+scaling,5 + key-aware routing,key-aware,1,10,random:10:1,60,600.0,40,10,78.564,32.24,46.172,100.0,1167,2.4547,0,0.0,0.0,0,,,,,,0,1.858,32.3
+scaling,5 + key-aware routing,key-aware,2,10,random:10:2,60,600.0,40,10,78.656,30.139,44.645,100.0,1156,2.6307,0,0.0,0.0,0,,,,,,0,1.987,30.2
+scaling,5 + key-aware routing,key-aware,3,10,random:10:3,60,600.0,40,10,49.66,27.412,34.098,100.0,4042,3.854,0,0.0,0.0,0,,,,,,0,2.329,25.76
+scaling,5 + key-aware routing,key-aware,4,10,random:10:4,60,600.0,40,10,70.358,50.953,56.803,100.0,3254,3.6867,0,0.0,0.0,0,,,,,,0,2.456,24.43
+scaling,5 + key-aware routing,key-aware,5,10,random:10:5,60,600.0,40,10,72.346,29.005,42.015,100.0,2531,3.1936,0,0.0,0.0,0,,,,,,0,2.418,24.81
+scaling,5 + key-aware routing,key-aware,6,10,random:10:6,60,600.0,40,10,48.005,21.278,29.2,100.0,4472,4.399,0,0.0,0.0,0,,,,,,0,2.762,21.73
+scaling,4 + priority scheduling,shortest,1,20,random:20:1,60,1125.0,40,20,55.402,25.881,34.783,100.0,6195,3.2644,0,0.0,0.0,0,,,,,,0,5.413,11.08
+scaling,4 + priority scheduling,shortest,2,20,random:20:2,60,1125.0,40,20,80.905,51.592,60.31,100.0,2432,2.6708,0,0.0,0.0,0,,,,,,0,5.013,11.97
+scaling,4 + priority scheduling,shortest,3,20,random:20:3,60,1125.0,40,20,63.071,23.596,35.455,100.0,7932,3.2017,0,0.0,0.0,0,,,,,,0,5.486,10.94
+scaling,4 + priority scheduling,shortest,4,20,random:20:4,60,1125.0,40,20,63.25,23.412,35.583,100.0,7314,2.9931,0,0.0,0.0,0,,,,,,0,4.976,12.06
+scaling,4 + priority scheduling,shortest,5,20,random:20:5,60,1125.0,40,20,73.948,69.272,70.69,100.0,5110,2.8664,0,0.0,0.0,0,,,,,,0,5.128,11.7
+scaling,4 + priority scheduling,shortest,6,20,random:20:6,60,1125.0,40,20,63.589,19.965,32.851,100.0,4952,2.9282,0,0.0,0.0,0,,,,,,0,4.974,12.06
+scaling,4r random multipath + refresh + priority,random multipath,1,20,random:20:1,60,1125.0,40,20,69.006,33.246,44.03,100.0,5426,3.2644,0,0.0,0.0,0,,,,,,0,6.41,9.36
+scaling,4r random multipath + refresh + priority,random multipath,2,20,random:20:2,60,1125.0,40,20,79.024,40.454,51.925,100.0,2354,2.6708,0,0.0,0.0,0,,,,,,0,5.698,10.53
+scaling,4r random multipath + refresh + priority,random multipath,3,20,random:20:3,60,1125.0,40,20,70.959,45.253,52.976,100.0,3854,3.2017,0,0.0,0.0,0,,,,,,0,6.124,9.8
+scaling,4r random multipath + refresh + priority,random multipath,4,20,random:20:4,60,1125.0,40,20,68.337,43.561,51.13,100.0,4418,2.9931,0,0.0,0.0,0,,,,,,0,6.112,9.82
+scaling,4r random multipath + refresh + priority,random multipath,5,20,random:20:5,60,1125.0,40,20,83.082,55.313,63.737,100.0,3088,2.8664,0,0.0,0.0,0,,,,,,0,5.946,10.09
+scaling,4r random multipath + refresh + priority,random multipath,6,20,random:20:6,60,1125.0,40,20,67.336,36.524,45.626,100.0,4422,2.9282,0,0.0,0.0,0,,,,,,0,5.684,10.56
+scaling,5 + key-aware routing,key-aware,1,20,random:20:1,60,1125.0,40,20,90.282,81.29,84.001,100.0,1276,4.5047,0,0.0,0.0,0,,,,,,0,6.453,9.3
+scaling,5 + key-aware routing,key-aware,2,20,random:20:2,60,1125.0,40,20,99.515,100.0,99.856,100.0,49,3.4176,0,0.0,0.0,0,,,,,,0,5.668,10.59
+scaling,5 + key-aware routing,key-aware,3,20,random:20:3,60,1125.0,40,20,90.484,99.665,96.907,100.0,965,4.5244,0,0.0,0.0,0,,,,,,0,6.631,9.05
+scaling,5 + key-aware routing,key-aware,4,20,random:20:4,60,1125.0,40,20,92.437,100.0,97.689,100.0,945,4.3265,0,0.0,0.0,0,,,,,,0,6.558,9.15
+scaling,5 + key-aware routing,key-aware,5,20,random:20:5,60,1125.0,40,20,96.936,89.865,92.01,100.0,364,3.9131,0,0.0,0.0,0,,,,,,0,6.395,9.38
+scaling,5 + key-aware routing,key-aware,6,20,random:20:6,60,1125.0,40,20,98.581,98.195,98.309,100.0,142,3.7747,0,0.0,0.0,0,,,,,,0,5.982,10.03
+scaling,4 + priority scheduling,shortest,1,30,random:30:1,60,1650.0,40,30,61.414,32.738,41.43,100.0,10797,3.3221,0,0.0,0.0,0,,,,,,0,9.991,6.01
+scaling,4 + priority scheduling,shortest,2,30,random:30:2,60,1650.0,40,30,47.516,17.449,26.454,100.0,15944,3.7808,0,0.0,0.0,0,,,,,,0,10.805,5.55
+scaling,4 + priority scheduling,shortest,3,30,random:30:3,60,1650.0,40,30,56.398,28.315,36.816,100.0,15486,3.4049,0,0.0,0.0,0,,,,,,0,9.806,6.12
+scaling,4 + priority scheduling,shortest,4,30,random:30:4,60,1650.0,40,30,14.117,8.445,10.136,98.33,49449,5.7654,0,0.0,0.0,0,,,,,,0,13.156,4.56
+scaling,4 + priority scheduling,shortest,5,30,random:30:5,60,1650.0,40,30,60.599,50.931,53.846,100.0,14140,3.3624,0,0.0,0.0,0,,,,,,0,9.801,6.12
+scaling,4 + priority scheduling,shortest,6,30,random:30:6,60,1650.0,40,30,69.416,40.278,48.943,100.0,8932,3.1347,0,0.0,0.0,0,,,,,,0,9.779,6.14
+scaling,4r random multipath + refresh + priority,random multipath,1,30,random:30:1,60,1650.0,40,30,80.395,58.76,65.318,100.0,5115,3.3221,0,0.0,0.0,0,,,,,,0,11.653,5.15
+scaling,4r random multipath + refresh + priority,random multipath,2,30,random:30:2,60,1650.0,40,30,61.896,29.774,39.394,100.0,11115,3.7808,0,0.0,0.0,0,,,,,,0,13.285,4.52
+scaling,4r random multipath + refresh + priority,random multipath,3,30,random:30:3,60,1650.0,40,30,61.394,40.825,47.051,100.0,12636,3.4049,0,0.0,0.0,0,,,,,,0,11.894,5.04
+scaling,4r random multipath + refresh + priority,random multipath,4,30,random:30:4,60,1650.0,40,30,14.117,8.445,10.136,98.33,47769,5.7654,0,0.0,0.0,0,,,,,,0,17.588,3.41
+scaling,4r random multipath + refresh + priority,random multipath,5,30,random:30:5,60,1650.0,40,30,81.299,55.046,62.961,100.0,4339,3.3624,0,0.0,0.0,0,,,,,,0,12.407,4.84
+scaling,4r random multipath + refresh + priority,random multipath,6,30,random:30:6,60,1650.0,40,30,64.709,33.674,42.903,100.0,9302,3.1347,0,0.0,0.0,0,,,,,,0,11.621,5.16
+scaling,5 + key-aware routing,key-aware,1,30,random:30:1,60,1650.0,40,30,98.458,100.0,99.533,100.0,232,4.4092,0,0.0,0.0,0,,,,,,0,11.917,5.03
+scaling,5 + key-aware routing,key-aware,2,30,random:30:2,60,1650.0,40,30,77.031,50.33,58.327,100.0,4374,5.301,0,0.0,0.0,0,,,,,,0,12.908,4.65
+scaling,5 + key-aware routing,key-aware,3,30,random:30:3,60,1650.0,40,30,87.807,100.0,96.309,100.0,1886,5.2308,0,0.0,0.0,0,,,,,,0,12.32,4.87
+scaling,5 + key-aware routing,key-aware,4,30,random:30:4,60,1650.0,40,30,22.561,14.303,16.766,98.33,31826,8.8203,0,0.0,0.0,0,,,,,,0,17.93,3.35
+scaling,5 + key-aware routing,key-aware,5,30,random:30:5,60,1650.0,40,30,91.297,92.06,91.83,100.0,1364,4.2302,0,0.0,0.0,0,,,,,,0,11.122,5.39
+scaling,5 + key-aware routing,key-aware,6,30,random:30:6,60,1650.0,40,30,86.039,78.484,80.731,100.0,2306,4.1562,0,0.0,0.0,0,,,,,,0,11.552,5.19
+scaling,4 + priority scheduling,shortest,1,50,random:50:1,60,2850.0,40,50,33.111,11.457,17.977,100.0,36767,4.2562,0,0.0,0.0,0,,,,,,0,26.483,2.27
+scaling,4 + priority scheduling,shortest,2,50,random:50:2,60,2850.0,40,50,24.817,9.643,14.169,100.0,43517,4.5521,0,0.0,0.0,0,,,,,,0,26.912,2.23
+scaling,4 + priority scheduling,shortest,3,50,random:50:3,60,2850.0,40,50,29.847,15.02,19.471,99.91,43167,4.4676,0,0.0,0.0,0,,,,,,0,26.972,2.22
+scaling,4 + priority scheduling,shortest,4,50,random:50:4,60,2850.0,40,50,27.407,12.264,16.778,100.0,38276,4.1061,0,0.0,0.0,0,,,,,,0,26.239,2.29
+scaling,4 + priority scheduling,shortest,5,50,random:50:5,60,2850.0,40,50,36.047,25.77,28.853,99.577,47962,4.6444,0,0.0,0.0,0,,,,,,0,29.165,2.06
+scaling,4 + priority scheduling,shortest,6,50,random:50:6,60,2850.0,40,50,33.065,10.722,17.433,100.0,30366,4.1023,0,0.0,0.0,0,,,,,,0,27.749,2.16
+scaling,4r random multipath + refresh + priority,random multipath,1,50,random:50:1,60,2850.0,40,50,42.464,15.551,23.655,100.0,27495,4.2562,0,0.0,0.0,0,,,,,,0,31.315,1.92
+scaling,4r random multipath + refresh + priority,random multipath,2,50,random:50:2,60,2850.0,40,50,24.813,9.839,14.306,100.0,41204,4.5521,0,0.0,0.0,0,,,,,,0,31.615,1.9
+scaling,4r random multipath + refresh + priority,random multipath,3,50,random:50:3,60,2850.0,40,50,34.445,11.691,18.522,99.91,35286,4.4676,0,0.0,0.0,0,,,,,,0,30.733,1.95
+scaling,4r random multipath + refresh + priority,random multipath,4,50,random:50:4,60,2850.0,40,50,26.082,7.469,13.017,100.0,37550,4.1061,0,0.0,0.0,0,,,,,,0,28.391,2.11
+scaling,4r random multipath + refresh + priority,random multipath,5,50,random:50:5,60,2850.0,40,50,43.422,20.079,27.081,99.577,35220,4.6444,0,0.0,0.0,0,,,,,,0,32.483,1.85
+scaling,4r random multipath + refresh + priority,random multipath,6,50,random:50:6,60,2850.0,40,50,40.142,13.201,21.293,100.0,25381,4.1023,0,0.0,0.0,0,,,,,,0,29.778,2.01
+scaling,5 + key-aware routing,key-aware,1,50,random:50:1,60,2850.0,40,50,56.914,77.17,71.071,100.0,17175,8.8352,0,0.0,0.0,0,,,,,,0,39.199,1.53
+scaling,5 + key-aware routing,key-aware,2,50,random:50:2,60,2850.0,40,50,32.264,12.255,18.223,100.0,30100,7.2356,0,0.0,0.0,0,,,,,,0,36.817,1.63
+scaling,5 + key-aware routing,key-aware,3,50,random:50:3,60,2850.0,40,50,46.423,21.15,28.738,99.91,22145,6.6265,0,0.0,0.0,0,,,,,,0,34.457,1.74
+scaling,5 + key-aware routing,key-aware,4,50,random:50:4,60,2850.0,40,50,39.465,96.666,79.616,100.0,17647,8.6049,0,0.0,0.0,0,,,,,,0,37.45,1.6
+scaling,5 + key-aware routing,key-aware,5,50,random:50:5,60,2850.0,40,50,50.305,63.521,59.557,99.577,21723,8.3558,0,0.0,0.0,0,,,,,,0,39.423,1.52
+scaling,5 + key-aware routing,key-aware,6,50,random:50:6,60,2850.0,40,50,66.546,96.94,87.811,100.0,11638,7.7279,0,0.0,0.0,0,,,,,,0,37.161,1.61

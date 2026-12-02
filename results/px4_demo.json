@@ -1,0 +1,75 @@
+{
+  "mode": "px4_sih",
+  "px4_nodes": [
+    "H1"
+  ],
+  "args": {
+    "px4": "H1",
+    "fake": false,
+    "duration": 150,
+    "speedup": 1.0,
+    "rate_scale": 0.5,
+    "load": 300.0,
+    "seed": 1,
+    "attack_at": 90.0,
+    "attack_end": 120.0,
+    "battery": "model",
+    "status_every": 5,
+    "compare_kinematic": false,
+    "out": "/Users/manaan/Desktop/cs576-drone-qkd-final/results"
+  },
+  "result": {
+    "commands_pct": 66.878,
+    "telemetry_pct": 22.365,
+    "sensitive_pct": 35.721,
+    "delivery_pct": 100.0,
+    "refused_requests": 2248,
+    "mean_sensitive_hops": 2.0917,
+    "moves": 3,
+    "flown_m": 161.2,
+    "reposition_battery_pct": 1.64,
+    "flagged_key_hops": 0,
+    "detection_s": 0.0,
+    "reroute_s": 0.0,
+    "unprotected_hops_over_attacked_link": 0,
+    "recovery_s": null,
+    "holds_above_90pct_s": null,
+    "hop_limit_drops": 0
+  },
+  "moves": [
+    [
+      "H1",
+      56.0,
+      [
+        185.3779850189647,
+        214.63354307732192,
+        60.00200271606445
+      ],
+      "starved: BASE"
+    ],
+    [
+      "H2",
+      66.0,
+      [
+        414.6446609406726,
+        214.64466094067262,
+        60.0
+      ],
+      "starved: BASE"
+    ],
+    [
+      "H2",
+      126.0,
+      [
+        364.6446609406726,
+        214.64466094067262,
+        60.0
+      ],
+      "starved: BASE"
+    ]
+  ],
+  "errors": {},
+  "px4_battery_pct": {
+    "H1": 50.0
+  }
+}

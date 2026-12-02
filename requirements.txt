@@ -1,0 +1,14 @@
+# Core: simulation, experiments, figures, tests  (Python 3.10+; tested on 3.12 and 3.13)
+numpy>=1.26
+matplotlib>=3.8
+pyyaml>=6.0
+pytest>=8.0
+networkx>=3.2        # 
+cryptography>=42.0   # AES-256-GCM session keys derived from QKD blocks
+
+# Live flight on PX4 SIH 
+#   pip install mavsdk-grpc        
+# Do NOT use mavsdk>=4 -- that is a different (native) API.
+
+# QKD cross-check against Argonne's simulator:
+#   pip install sequence

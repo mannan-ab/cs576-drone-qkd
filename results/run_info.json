@@ -1,0 +1,94 @@
+{
+  "experiments": {
+    "ablation": {
+      "seeds": 10,
+      "quick": false,
+      "workers": 2,
+      "cpu_count": 2,
+      "python": "3.13.18",
+      "started": "2026-11-19 22:01:33",
+      "finished": "2026-11-19 22:27:23"
+    },
+    "scarcity": {
+      "seeds": 10,
+      "quick": false,
+      "workers": 2,
+      "cpu_count": 2,
+      "python": "3.13.18",
+      "started": "2026-11-19 22:01:33",
+      "finished": "2026-11-19 22:27:23"
+    },
+    "sensitivity": {
+      "seeds": 10,
+      "quick": false,
+      "workers": 2,
+      "cpu_count": 2,
+      "python": "3.13.18",
+      "started": "2026-11-19 22:01:33",
+      "finished": "2026-11-19 22:27:23"
+    },
+    "load": {
+      "seeds": 10,
+      "quick": false,
+      "workers": 2,
+      "cpu_count": 2,
+      "python": "3.13.18",
+      "started": "2026-11-19 22:01:33",
+      "finished": "2026-11-19 22:27:23"
+    },
+    "anchor": {
+      "seeds": 10,
+      "quick": false,
+      "workers": 2,
+      "cpu_count": 2,
+      "python": "3.13.18",
+      "started": "2026-11-19 22:01:33",
+      "finished": "2026-11-19 22:27:23"
+    },
+    "failure": {
+      "seeds": 10,
+      "quick": false,
+      "workers": 2,
+      "cpu_count": 2,
+      "python": "3.13.18",
+      "started": "2026-11-19 22:01:33",
+      "finished": "2026-11-19 22:27:23"
+    },
+    "scaling": {
+      "seeds": 10,
+      "quick": false,
+      "workers": 2,
+      "cpu_count": 2,
+      "python": "3.13.18",
+      "started": "2026-11-19 22:01:33",
+      "finished": "2026-11-19 22:27:23"
+    },
+    "speedup": {
+      "seeds": 10,
+      "quick": false,
+      "workers": 2,
+      "cpu_count": 2,
+      "python": "3.13.18",
+      "started": "2026-11-19 22:01:33",
+      "finished": "2026-11-19 22:27:23"
+    },
+    "alpha": {
+      "seeds": 10,
+      "quick": false,
+      "workers": 2,
+      "cpu_count": 2,
+      "python": "3.13.18",
+      "started": "2026-11-19 22:29:53",
+      "finished": "2026-11-19 22:35:13"
+    }
+  },
+  "last_run": {
+    "seeds": 10,
+    "quick": false,
+    "workers": 2,
+    "cpu_count": 2,
+    "python": "3.13.18",
+    "started": "2026-11-19 22:29:53",
+    "finished": "2026-11-19 22:35:13"
+  }
+}

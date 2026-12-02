@@ -1,0 +1,16 @@
+# An eavesdropper taps the BASE-H1 link (80% of photons) from t=40 s to t=60 s.
+# Run:  python -m experiments.runner --scenario scenarios/eavesdropper.yaml
+name: eavesdropper
+topology: demo            # demo | mesh | random:<drones>:<seed>
+duration: 90              # seconds of traffic (after a 6 s warm-up)
+load: 300                 # messages per second, all tiers
+rate_scale: 1.0           # multiply every key rate (sensitivity sweep)
+seeds: [1, 2, 3, 4, 5]
+events:                   # [time_s, "eavesdrop", node_a, node_b, fraction] | [t, "clear", a, b]
+  - [40, eavesdrop, BASE, H1, 0.8]
+  - [60, clear, BASE, H1]
+configs:                  # names from experiments/runner.py CONFIGS
+  - "1 naive (shortest, QKD for all)"
+  - "4 + priority scheduling"
+  - "4r random multipath + refresh + priority"
+  - "5 + key-aware routing"

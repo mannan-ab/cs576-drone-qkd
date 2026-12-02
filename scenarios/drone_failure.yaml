@@ -1,0 +1,14 @@
+# Hub H2 is lost at t=40 s. The mesh layout adds drone-to-drone links D1-D2 and D3-D4,
+# so no field drone is cut off; the question is how routing copes with half the
+# gateway's key supply gone.   Run: python -m experiments.runner --scenario scenarios/drone_failure.yaml
+name: drone_failure
+topology: mesh
+duration: 120
+load: 300
+seeds: [1, 2, 3, 4, 5]
+events:                   # [time_s, "kill", node]
+  - [40, kill, H2]
+configs:
+  - "4 + priority scheduling"
+  - "4r random multipath + refresh + priority"
+  - "5 + key-aware routing"

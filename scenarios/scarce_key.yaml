@@ -1,0 +1,15 @@
+# Key is scarce (every rate x0.6) over a long mission: the regime where flying hubs closer
+# to make more key pays off.   Run: python -m experiments.runner --scenario scenarios/scarce_key.yaml
+name: scarce_key
+topology: demo
+duration: 400
+load: 300
+rate_scale: 0.6
+seeds: [1, 2, 3]
+events:
+  - [40, eavesdrop, BASE, H1, 0.8]
+  - [60, clear, BASE, H1]
+configs:
+  - "4 + priority scheduling"
+  - "5 + key-aware routing"
+  - "6 + repositioning (full system)"

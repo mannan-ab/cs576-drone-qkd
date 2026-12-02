@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+venv/
+.venv/
+.DS_Store
+.idea/
+.vscode/
+# per-run scratch; the committed results/ CSVs and figures are the report's evidence
+results/scratch/
+*.log
